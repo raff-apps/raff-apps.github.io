@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.raff.rahaly",
+      "sha256_cert_fingerprints": ["FD:8F:F9:BD:62:B6:32:34:B5:ED:7E:80:32:80:AF:87:33:C4:CA:E3:08:35:E9:6D:D1:97:5E:4D:B1:B9:E7:4A"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.raff.english",
+      "sha256_cert_fingerprints": ["FD:8F:F9:BD:62:B6:32:34:B5:ED:7E:80:32:80:AF:87:33:C4:CA:E3:08:35:E9:6D:D1:97:5E:4D:B1:B9:E7:4A"]
+    }
+  }
+]
